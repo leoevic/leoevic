@@ -25,6 +25,15 @@
 ---
 
 <div>
+  <h2>🤖 Agents</h2>
+  <div>
+    <img src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/claude/claude-original.svg" title="Claude" alt="Claude" width="40" />&nbsp;
+  </div>
+</div>
+
+---
+
+<div>
   <h2>🧊 My Stats</h2>
   <a href="https://git.io/streak-stats"><img src="http://github-readme-streak-stats.herokuapp.com?user=leoevic&theme=highcontrast&hide_border=true&border_radius=0&background=45%2C0052EB%2C00BAEB&hide_current_streak=true" alt="GitHub Streak" /></a>
 </div>
