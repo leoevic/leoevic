@@ -29,6 +29,7 @@
   <div>
     <img src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/claude/claude-original.svg" title="Claude" alt="Claude" width="40" />&nbsp;
   </div>
+  <b>Note</b>: Even though I use AI for researching documentation and writing boilerplate code, I avoid "vibe coding" unless stated otherwise.
 </div>
 
 ---
